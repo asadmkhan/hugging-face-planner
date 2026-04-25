@@ -1,0 +1,13 @@
+[project]
+name = "smolagents-planner"
+version = "0.1.0"
+description = "Experiments with smolagents — building agents using code execution"
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+authors = [
+    { name = "Asad Khan", email = "asadmateenkhan@gmail.com" }
+]
+dependencies = [
+    "ddgs>=9.14.1",
+    "smolagents>=1.24.0",
+]
